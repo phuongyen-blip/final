@@ -1,0 +1,12 @@
+{
+  "tasks": [],
+  "coins": 0,
+  "items": [],
+  "streak": {
+    "current_streak": 2,
+    "total_days": 2,
+    "last_login_date": "2026-01-12",
+    "milestones_reached": [],
+    "pause_count": 9
+  }
+}

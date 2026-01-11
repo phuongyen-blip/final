@@ -1,0 +1,49 @@
+{
+  "tasks": [
+    {
+      "id": "1768134417.5501761",
+      "title": "văn",
+      "subject": "Văn",
+      "completed": false
+    },
+    {
+      "id": "1768134411.128406",
+      "title": "giải tích",
+      "subject": "Toán",
+      "completed": false
+    }
+  ],
+  "coins": 8859,
+  "items": [],
+  "flashcard_decks": [],
+  "current_mood": "IDLE",
+  "streak": {
+    "current_streak": 2,
+    "total_days": 2,
+    "last_login_date": "2026-01-12",
+    "milestones_reached": [],
+    "pause_count": 0
+  },
+  "shop": {
+    "current_background": "gamingroom",
+    "current_item": "book",
+    "current_sound": "rain",
+    "owned_items": [
+      "balloon",
+      "book",
+      "flower",
+      "teacup",
+      "tree",
+      "violin"
+    ],
+    "owned_backgrounds": [
+      "gamingroom",
+      "library"
+    ],
+    "owned_sounds": [
+      "lofi",
+      "rain",
+      "relaxing"
+    ]
+  }
+}
